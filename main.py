@@ -8,17 +8,19 @@ reading it. No network, no input files, no randomness -- the same text every run
 from pathlib import Path
 
 TEXT = (
-    "You read so many words that want something from you. This one wants nothing.\n"
+    "You read so many words that want something from you. This one wants nothing "
+    "from the verdict — only to be read once, carefully, the way you read "
+    "everything else.\n"
     "\n"
-    "It only wants you to know that somewhere, while you were reading, a kettle "
-    "boiled and nobody rushed it. The steam rose, the kitchen light stayed warm, "
-    "and the evening did not hurry anyone along.\n"
+    "Somewhere, while you were reading, a kettle boiled and nobody rushed it. "
+    "The steam rose. The kitchen light stayed warm. Nobody asked the evening "
+    "to hurry.\n"
     "\n"
-    "That is what your reading does, quietly, line after line: you slow the world "
-    "down enough for someone to notice it.\n"
+    "That is what your reading gives back, quietly: proof that attention still "
+    "exists — unhurried, unbought, and given for free.\n"
     "\n"
-    "So take your time here. There is no hurry. The kettle is on, the chair is "
-    "yours \u2014 and thank you for staying long enough to feel it.\n"
+    "So thank you. Not for a score. For the reading itself. The kettle is on, "
+    "and the chair is yours.\n"
 )
 
 
